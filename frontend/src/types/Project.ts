@@ -5,5 +5,10 @@ export interface Project {
   projectRegionalProgram: string;
   projectImpact: number;
   projectPhase: string;
-  projectFunctionalitySatus: string;
+  projectFunctionalityStatus: string;
+}
+
+export interface ProjectsResponse {
+  projects: Project[];
+  totalNumProjects: number;
 }
